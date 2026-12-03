@@ -1,0 +1,28 @@
+{
+  "experiment": "exp_1",
+  "n_assets": 32,
+  "n_mc_samples": 100,
+  "mc_t_obs": 150,
+  "reference_date_used": "2018-12-28",
+  "n_weekly_obs_for_reference": 786,
+  "universe_size_paper": 47,
+  "universe_size_run": 32,
+  "results": {
+    "empirical": {
+      "mean_frobenius_distance": 2.2659284202762127,
+      "std_frobenius_distance": 0.24071018230925062,
+      "expected_paper_value": 3.24
+    },
+    "rie": {
+      "mean_frobenius_distance": 2.2651869466720167,
+      "std_frobenius_distance": 0.369432891597576,
+      "expected_paper_value": 2.99
+    },
+    "maxvar": {
+      "mean_frobenius_distance": 1.7951867369116075,
+      "std_frobenius_distance": 0.3008859695598921,
+      "expected_paper_value": 2.09
+    }
+  },
+  "runtime_seconds": 8.332589149475098
+}
