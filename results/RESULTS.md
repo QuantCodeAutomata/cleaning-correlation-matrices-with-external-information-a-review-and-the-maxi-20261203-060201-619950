@@ -136,7 +136,7 @@ empirical matrix here, but this was not separately confirmed for exp_2.
   2018-12-31 (729 weekly observations after a one-year EMA burn-in) instead
   of the paper's 1993-01-01 to 2018-12-31. The data-end date (2018-12-31)
   and the reference date for exp_1 (2018-12-28) match the paper.
-- **RIE implementation.** The paper (implementation_notes) refers to Bun et
+- **RIE implementation.** The paper refers to Bun et
   al. (2016, 2017) without printing the estimator in full; no maintained
   Python package implementing it was found. `src/rie.py` implements the
   nonlinear-shrinkage eigenvalue correction from the Marchenko-Pastur
@@ -150,16 +150,14 @@ empirical matrix here, but this was not separately confirmed for exp_2.
   not depend on realised future returns and does not change the Sharpe
   ratio ranking. Weekly returns are built from Friday-to-Friday
   (`W-FRI`) resampled prices, and the Sharpe ratio is annualised as weekly
-  Sharpe x sqrt(52); the paper does not state either convention explicitly
-  (implementation_notes).
+  Sharpe x sqrt(52); the paper does not state either convention explicitly.
 
 ## Not reproduced
 
-Nothing beyond the two selected experiments was in scope. Within exp_1 and
-exp_2, every quantity the paper reports in Table 1 and Table 3 was computed;
-none is omitted. The material gaps to the paper's numbers and to its
-qualitative claims (ranking of estimators, direction of MaxVar's advantage at
-a shorter window) are reported above as "not reproduced" or "partially
-reproduced" per metric, with the identified contributing factors (reduced
-universe, shifted sample period, finite-N RIE recipe) and, where no single
-cause was confirmed, stated as such.
+Within exp_1 and exp_2, every quantity the paper reports in Table 1 and
+Table 3 was computed; none is omitted. The material gaps to the paper's
+numbers and to its qualitative claims (ranking of estimators, direction of
+MaxVar's advantage at a shorter window) are reported above as "not
+reproduced" or "partially reproduced" per metric, with the identified
+contributing factors (reduced universe, shifted sample period, finite-N RIE
+recipe) and, where no single cause was confirmed, stated as such.

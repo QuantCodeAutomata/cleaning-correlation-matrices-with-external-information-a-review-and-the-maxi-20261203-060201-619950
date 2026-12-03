@@ -21,9 +21,9 @@ def sharpe_ratio(returns: pd.Series, periods_per_year: int) -> float:
     """Annualised Sharpe ratio: mean(returns) / std(returns) * sqrt(periods_per_year).
 
     The paper reports Sharpe ratios of the risk parity portfolio "before
-    costs" (Section 4.1) without stating the annualisation factor explicitly
-    (implementation_notes); the standard convention of scaling the per-period
-    Sharpe ratio by the square root of the number of periods per year is used.
+    costs" (Section 4.1) without stating the annualisation factor explicitly;
+    the standard convention of scaling the per-period Sharpe ratio by the
+    square root of the number of periods per year is used.
     """
     assert periods_per_year > 0
     mu = returns.mean()

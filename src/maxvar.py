@@ -2,8 +2,8 @@
 
 Custom implementation of Section 2 of "Cleaning correlation matrices with
 external information: a review and the Maximum Variance estimator". No
-existing Python library implements this estimator (Context7 search found no
-equivalent), so it is coded from the paper's four steps and Proposition 1.
+existing Python library implements this estimator, so it is coded from the
+paper's four steps and Proposition 1.
 """
 
 from __future__ import annotations

@@ -120,8 +120,8 @@ PORTFOLIO_TARGET_VOL_ANNUAL = 0.10  # not specified in the paper; arbitrary posi
 WEEKLY_RESAMPLE_RULE = "W-FRI"
 
 # Sharpe-ratio annualisation: the paper computes weekly returns but does not
-# state the annualisation factor explicitly (implementation_notes); weekly
-# Sharpe ratio x sqrt(52) is used, the standard convention for weekly data.
+# state the annualisation factor explicitly; weekly Sharpe ratio x sqrt(52)
+# is used, the standard convention for weekly data.
 WEEKS_PER_YEAR = 52
 
 # Expected outcomes reported in Table 3 (Section 4.3), used only for

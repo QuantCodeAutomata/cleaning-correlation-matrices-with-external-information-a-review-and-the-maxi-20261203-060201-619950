@@ -4,7 +4,7 @@ Custom implementation of the nonlinear-shrinkage estimator of
 Bun, Bouchaud and Potters (2016, 2017), as referenced (but not restated in
 full) by Section 3 and Section 4.1 of "Cleaning correlation matrices with
 external information: a review and the Maximum Variance estimator".
-Context7 found no maintained Python package implementing this estimator
+No maintained Python package implements this estimator
 ("nlinshrink"/"pyriest" are not available in this environment), so the
 finite-N numerical recipe of Bun, Bouchaud & Potters, "Cleaning large
 correlation matrices: tools from random matrix theory", Physics Reports 666
