@@ -14,8 +14,8 @@
       "expected_paper_value": 3.24
     },
     "rie": {
-      "mean_frobenius_distance": 2.2651869466720167,
-      "std_frobenius_distance": 0.369432891597576,
+      "mean_frobenius_distance": 2.9618333662267515,
+      "std_frobenius_distance": 0.4297748857936134,
       "expected_paper_value": 2.99
     },
     "maxvar": {
@@ -24,5 +24,5 @@
       "expected_paper_value": 2.09
     }
   },
-  "runtime_seconds": 8.332589149475098
+  "runtime_seconds": 0.23779869079589844
 }

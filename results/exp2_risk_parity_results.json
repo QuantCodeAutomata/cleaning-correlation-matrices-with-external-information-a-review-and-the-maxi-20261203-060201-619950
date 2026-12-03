@@ -1,0 +1,44 @@
+{
+  "experiment": "exp_2",
+  "n_assets": 32,
+  "universe_size_paper": 47,
+  "universe_size_run": 32,
+  "stats_period": [
+    "2005-01-01",
+    "2018-12-31"
+  ],
+  "data_period_used": [
+    "2003-12-01",
+    "2018-12-31"
+  ],
+  "eta_corr_baseline": 0.0013333333333333333,
+  "eta_corr_short": 0.01,
+  "sharpe_baseline": {
+    "empirical": 0.44823056228483465,
+    "rie": 0.45063593516240824,
+    "maxvar": 0.4183489590866328
+  },
+  "sharpe_baseline_n_returns": {
+    "empirical": 729,
+    "rie": 729,
+    "maxvar": 729
+  },
+  "sharpe_short": {
+    "rie": 0.7038800906114612,
+    "maxvar": 0.5619580122971434
+  },
+  "sharpe_short_n_returns": {
+    "rie": 729,
+    "maxvar": 729
+  },
+  "expected_sharpe_baseline": {
+    "empirical": 1.17,
+    "rie": 1.24,
+    "maxvar": 1.28
+  },
+  "expected_sharpe_short": {
+    "rie": 0.93,
+    "maxvar": 1.05
+  },
+  "runtime_seconds": 2.2807769775390625
+}

@@ -29,18 +29,21 @@ def _finite_n_xi(eigvals: np.ndarray, q: float) -> np.ndarray:
 
         g_N(z) = (1/N) * sum_j 1 / (z - lambda_j),
 
-    is evaluated just below the real axis at z = lambda_i - i*eta_i, with a
-    regularising eta_i proportional to lambda_i / sqrt(N) (the recipe used to
-    avoid the poles of g_N exactly on the real axis). The cleaned eigenvalue
-    is then the Ledoit-Peche oracle
+    is evaluated just below the real axis at z = lambda_i - i*eta, with a
+    regularising width eta = N^{-1/2} shared by every eigenvalue (Bun,
+    Bouchaud & Potters 2017, Eq. (4.9) and surrounding discussion: a single
+    vanishing imaginary part of order 1/sqrt(N) smooths the discrete
+    empirical spectrum into a continuous density without biasing the
+    separated top ("spike") eigenvalues, which an eigenvalue-dependent width
+    over-smooths). The cleaned eigenvalue is then the Ledoit-Peche oracle
 
-        xi_i = lambda_i / | 1 - q + q * lambda_i * g_N(lambda_i - i*eta_i) |^2 ,
+        xi_i = lambda_i / | 1 - q + q * lambda_i * g_N(lambda_i - i*eta) |^2 ,
 
     where q = n / T is the ratio of the number of assets to the effective
     number of observations used to estimate the empirical correlation matrix.
     """
     n = len(eigvals)
-    eta = np.maximum(eigvals, 1e-8) / np.sqrt(n)
+    eta = 1.0 / np.sqrt(n)
     z = eigvals - 1j * eta
     # g_N(z_i) = (1/n) * sum_j 1 / (z_i - lambda_j), vectorised over i, j.
     g = np.mean(1.0 / (z[:, None] - eigvals[None, :]), axis=1)
